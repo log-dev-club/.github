@@ -55,7 +55,7 @@
 <img src="https://github-stats-extended.vercel.app/api?username=kimyangmin&show_icons=true&theme=radical&border_radius=15&hide_title=false" width="410"/>
 <img src="https://github-stats-extended.vercel.app/api?username=jaehun221&show_icons=true&theme=radical&border_radius=15&hide_title=false" width="410"/>
 <img src="https://github-stats-extended.vercel.app/api?username=gaengji&show_icons=true&theme=radical&border_radius=15&hide_title=false" width="410"/>
-<img src="https://github-stats-extended.vercel.app/api?username=jiyongma-1&show_icons=true&theme=radical&border_radius=15&hide_title=false" width="410"/>
+<img src="https://github-stats-extended.vercel.app/api?username=Damorisu&show_icons=true&theme=radical&border_radius=15&hide_title=false" width="410"/>
 <img src="https://github-stats-extended.vercel.app/api?username=hanbg191919-eng&show_icons=true&theme=radical&border_radius=15&hide_title=false" width="410"/>
 <img src="https://github-stats-extended.vercel.app/api?username=Zpflr1241&show_icons=true&theme=radical&border_radius=15&hide_title=false" width="410"/>
 </div>
